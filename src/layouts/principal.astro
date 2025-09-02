@@ -1,0 +1,28 @@
+---
+// Importa así al inicio del archivo .astro
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+---
+
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistema Creación Colectiva</title>
+
+<link rel="icon" href="/faviconSCC.svg" type="image/svg+xml" />
+  </head>
+
+<body>
+  <Header />
+
+<slot />
+
+  <Footer />
+</body>
+
+        </html>

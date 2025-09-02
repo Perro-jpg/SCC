@@ -1,0 +1,36 @@
+.footer {
+    background-color: #f8f8f8;
+    flex-direction: column;
+    
+}
+
+.footer-logo  {
+  padding: 16px;
+  padding-left: 25px;
+    display:flex;
+    justify-content: center;
+}
+
+.social-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: Helvetica, sans-serif;
+    padding: 16px;
+    padding-left: 25px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    scale: .7;
+}
+
+.social-icons a {
+    fill: #000000;
+}
+.social-icons a:hover {
+    fill: #f148e5;
+}

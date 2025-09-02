@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+/* transportes.css */
+
+.animasvg {
+  width: 40%;
+  height: auto;
+}
+
+/* Estilo base para todas las flechas */
+.rosa, .azulClaro, .azul, .morado, .verde, .verdeClaro, .naranja, .verde, .rojo  {
+  fill: black;
+  opacity: 0.2;
+  pointer-events: all; /* Permite la interacción con las flechas */
+}
+
+/* Estilo animado al pasar el cursor sobre el grupo Rosas */
+#Rosas:hover .rosa {
+  fill: #f04e98;
+  animation: iluminarGrupo 0.6s ease-in-out infinite alternate;
+}
+
+/* Escalonado Rosas */
+#Rosas:hover #rosa1 {
+  animation-delay: 0s;
+}
+#Rosas:hover #rosa2 {
+  animation-delay: 0.1s;
+}
+#Rosas:hover #rosa3 {
+  animation-delay: 0.2s;
+}
+
+/* Estilo animado al pasar el cursor sobre el grupo AzulClaro */
+#AzulClaro:hover .azulClaro {
+  fill: #4EC3E0;
+  animation: iluminarGrupo 0.6s ease-in-out infinite alternate;
+}
+
+/* Escalonado AzulClaro */
+#AzulClaro:hover #azulclaro1 {
+  animation-delay: 0s;
+}
+#AzulClaro:hover #azulclaro2 {
+  animation-delay: 0.3s;
+}
+
+/* Estilo animado al pasar el cursor sobre el grupo Azul */
+#Azul:hover .azul {
+  fill:#0057B8;
+   animation: iluminarGrupo 0.6s ease-in-out infinite alternate;
+}
+/* Escalonado Azul */
+#Azul:hover #azul1 {
+  animation-delay: 0s;
+}
+#Azul:hover #azul2 {
+  animation-delay: 0.3s;
+}
+/* Estilo animado al pasar el cursor sobre el grupo Morado */
+#Morado:hover .morado {
+  fill:#9B26B6;
+  animation: iluminarGrupo 0.6s ease-in-out infinite alternate;
+}
+/* Escalonado Morado */ 
+#Morado:hover #morado1 {
+  animation-delay: 0s;
+}
+#Morado:hover #morado2 {
+  animation-delay: 0.1s;
+}
+#Morado:hover #morado3 {
+  animation-delay: 0.2s;
+}
+/* Estilo animado al pasar el cursor sobre el grupo Verde */
+#Verde:hover .verde {
+  fill: #009A44;
+  animation: iluminarGrupo 0.6s ease-in-out infinite alternate;
+}
+/* Escalonado Verde */
+#Verde:hover #verde1 {
+  animation-delay: 0s;
+}
+#Verde:hover #verde2 {
+  animation-delay: 0.3s;
+}
+/* Estilo animado al pasar el cursor sobre el grupo VerdeClaro */
+#VerdeClaro:hover .verdeClaro {
+  fill: #78BE20;
+  animation: iluminarGrupo 0.6s ease-in-out infinite alternate;
+}
+/* Escalonado VerdeClaro */
+#VerdeClaro:hover #verdeclaro1 {
+  animation-delay: 0s;
+}
+#VerdeClaro:hover #verdeclaro2 {
+  animation-delay: 0.1s;
+}
+#VerdeClaro:hover #verdeclaro3 {
+  animation-delay: 0.2s;
+}
+/* Estilo animado al pasar el cursor sobre el grupo Naranja */
+#Naranja:hover .naranja {
+  fill: #FE5000;
+  animation: iluminarGrupo 0.6s ease-in-out infinite alternate;
+}
+/* Escalonado Naranja */
+#Naranja:hover #naranja1 {
+  animation-delay: 0s;
+}
+#Naranja:hover #naranja2 {
+  animation-delay: 0.s;
+}
+#Naranja:hover #naranja3 {
+  animation-delay: 0.2s;
+}
+
+/* Estilo animado al pasar el cursor sobre el grupo Rojo */
+#Rojo:hover .rojo {
+  fill: #C8102E;
+  animation: iluminarGrupo 0.6s ease-in-out infinite alternate;
+}
+/* Escalonado Rojo */
+#Rojo:hover #rojo1 {
+  animation-delay: 0s;
+}
+#Rojo:hover #rojo2 {
+  animation-delay: 0.3s;
+}
+
+/* Animación compartida */
+@keyframes iluminarGrupo {
+  from {
+    opacity: 0.2;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
